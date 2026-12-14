@@ -10,9 +10,3 @@
 | `github.com/dusted-go/security/rng` | `github.com/dustedcodes/go-pkg/security/rng` |
 | `github.com/dusted-go/security/sig` | `github.com/dustedcodes/go-pkg/security/sig` |
 | `github.com/dusted-go/security/token` | `github.com/dustedcodes/go-pkg/security/token` |
-
-# Security
-
-Security related Go packages for the use in personal projects.
-
-Quite frankly there's nothing really interesting to see here :)
